@@ -1,16 +1,19 @@
-# 청년층 혼인 변화와 결혼 의향 분석
+# 한국 청년은 왜 결혼을 계획하지 않는가?
 
-AI데이터분석실습 최종 튜토리얼 (개발 중)
+AI데이터분석실습 (21501755) 최종 튜토리얼 · 20231476 유병욱
 
-## Data collection — 2026-12-01
+- 튜토리얼 웹페이지: https://bwyoo.github.io/
+- 노트북: [final_project.ipynb](final_project.ipynb)
+- HTML: [final_project.html](final_project.html)
 
-- 기존 집계자료 17 CSV (공식 통계표 전사 및 탐색용 합본; 수치 검증 필요)
-- 성별·연령별 혼인율 1990–2025 (288행, 공식 보고서 전사; 원문 대조 필요)
-- 국민여가활동조사 2006–2022, 11개 조사연도 (SPSS 원자료 및 코드북): https://www.data.go.kr/data/15119009/fileData.do
-- 청년삶실태조사 2022 (14,966행), 2024 (15,098행), CSV 및 코드북: https://mdis.mods.go.kr/dwnlSvc/ofrSurvSearch.do?curMenuNo=UI_POR_P9240
-- 집계자료 출처: https://kosis.kr/ ; https://www.index.go.kr/ ; https://stat.kisdi.re.kr/
+## 구성
 
-## Workflow
-Data collection → Data processing → EDA → hypothesis testing & ML → insights. EDA에서 가설을 발굴하며 실제 혼인율과 개인 결혼 계획은 별개 결과로 취급한다. 서로 다른 설문 응답자를 결합하지 않는다.
+데이터 수집 → 데이터 처리 → 탐색적 데이터 분석과 시각화 → 가설 검정 → 머신러닝 → 인사이트와 정책 제언
 
-원자료 및 개인별 파생 데이터는 공개 저장소에 게시하지 않는다. 이용 조건을 준수하여 직접 다운로드하고 로컬에서 분석한다. 최종 제출물은 Notebook 및 HTML이다. 현재는 개발 중이며 제출본이 아니다.
+## 사용 데이터
+
+- 청년삶실태조사 2022·2024 (국무조정실·한국보건사회연구원): [MDIS](https://mdis.mods.go.kr/dwnlSvc/ofrSurvSearch.do?curMenuNo=UI_POR_P9240)
+- 국민여가활동조사 2022 (문화체육관광부): [공공데이터포털](https://www.data.go.kr/data/15119009/fileData.do)
+- 혼인건수·조혼인율 2016~2025 (국가데이터처): [e-나라지표](https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0026&period=N&stts_cd=F002601)
+
+원자료는 이용 조건에 따라 이 저장소에 포함하지 않는다. 내려받는 방법은 노트북 2.1절에 있다.
